@@ -14,7 +14,7 @@ pnpm dev
 bun dev
 ```
 
-Open [https://finis-music.netlify.app/]([http://localhost:3000](https://finis-music.netlify.app/)) with your browser to see the result.
+Open [https://finis-music.netlify.app/](https://finis-music.netlify.app/)) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
